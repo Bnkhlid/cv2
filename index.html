@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV Masters</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: "Cairo", sans-serif;
+        background: #f9f9f9;
+        color: #333;
+      }
+
+      header {
+        background: #fff;
+        color: #1e3c72;
+        padding: 15px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      header h1 {
+        margin: 0;
+        font-size: 26px;
+      }
+
+      nav {
+        display: flex;
+      }
+
+      nav a {
+        color: #1e3c72;
+        margin: 0 10px;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      .menu-toggle {
+        display: none;
+        font-size: 28px;
+        cursor: pointer;
+      }
+
+      .hero {
+        background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+          url("po.jpg");
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: #fff;
+        text-align: center;
+        background-size: cover;
+        background-position: center;
+      }
+
+      .hero h2 {
+        font-size: 38px;
+        margin: 10px 0;
+      }
+
+      .btn {
+        background: #1e3c72;
+        color: #fff;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 18px;
+      }
+
+      .btn:hover {
+        background: #305fa8;
+      }
+
+      section {
+        padding: 50px 20px;
+        text-align: center;
+      }
+
+      section h2 {
+        color: #1e3c72;
+        margin-bottom: 30px;
+      }
+
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+      }
+
+      .card {
+        background: #fff;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        transition: 0.3s;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+      }
+
+      .card img {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+      }
+
+      .card-description {
+        margin-top: 10px;
+        font-size: 14px;
+        color: #555;
+        line-height: 1.5;
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 15px;
+      }
+
+      .gallery-grid img {
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      .testimonial {
+        display: none;
+      }
+      .testimonial.active {
+        display: block;
+      }
+
+      .stars {
+        color: gold;
+        font-size: 20px;
+        margin-top: 10px;
+      }
+
+      .pricing-cards {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+      }
+
+      .price-card {
+        background: #fff;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        width: 220px;
+      }
+
+      footer {
+        background: #606671;
+        color: #fff;
+        padding: 20px;
+        text-align: center;
+      }
+
+      iframe,
+      img,
+      video {
+        max-width: 100%;
+        height: auto;
+      }
+
+      /* ===== تحسين الموبايل ===== */
+      @media (max-width: 768px) {
+        header {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+        nav {
+          display: none;
+          flex-direction: column;
+          width: 100%;
+        }
+        nav a {
+          margin: 10px 0;
+        }
+        .menu-toggle {
+          display: block;
+        }
+        .hero h2 {
+          font-size: 28px;
+        }
+        .btn {
+          font-size: 16px;
+          padding: 10px 20px;
+        }
+        .cards {
+          grid-template-columns: 1fr;
+        }
+        .gallery-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+        .price-card {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>CV Masters</h1>
+      <span class="menu-toggle" onclick="toggleMenu()">☰</span>
+      <nav>
+        <a href="#services">الخدمات</a>
+        <a href="#video">فيديو</a>
+        <a href="#testimonials">آراء العملاء</a>
+        <a href="#pricing">الأسعار</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h2>خلي CV يوصلك للإنترفيو</h2>
+      <a
+        href="https://wa.me/201067307681?text=السلام عليكم، مهتم بخدمات CV Masters"
+        target="_blank"
+        class="btn"
+        >اطلب خدمتك الآن</a
+      >
+    </section>
+
+    <section id="services">
+      <h2>خدماتنا</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="ATS-Friendly-Resume-Template.jpg" alt="ATS CV" />
+          <h3>ATS CV</h3>
+          <div class="card-description">
+            سيرة ذاتية احترافية مصممة لتكون متوافقة مع أنظمة التوظيف الآلية
+            (ATS)، تضمن مرور CVك بسهولة عند التقديم.
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="سيرة ذاتية احترافية أبيض وأسود سادة  .jpg"
+            alt="CV بالعربي"
+          />
+          <h3>CV بالعربي</h3>
+          <div class="card-description">
+            سيرة ذاتية منظمة باللغة العربية تعرض خبراتك ومهاراتك بشكل احترافي
+            وجذاب لسوق العمل المحلي.
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="original-5da23a472e1634a00c0801c9645f1cb7.webp"
+            alt="بورتفوليو"
+          />
+          <img
+            src="e53b70c9d4cc797ffa5c2016712563ce_thumb.png"
+            alt="بورتفوليو"
+          />
+          <h3>بورتفوليو</h3>
+          <div class="card-description">
+            بورتفوليو شخصي يعرض أعمالك ومهاراتك على شكل صفحة أو موقع، مناسب
+            للعرض على العملاء أو أصحاب العمل.
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="marketing-intern-example-cover-letter.svg"
+            alt="كافر ليتر"
+          />
+          <h3>كافر ليتر</h3>
+          <div class="card-description">
+            خطاب تعريفي مخصص لكل وظيفة يعزز فرصك ويبرز اهتمامك بالوظيفة بشكل
+            محترف وجذاب.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="video">
+      <h2>أهمية الـ ATS</h2>
+      <p>شاهد الفيديو المبسط لتعرف ليه لازم CV يكون متوافق مع أنظمة التوظيف</p>
+      <video controls playsinline preload="metadata" poster="poster.jpg">
+        <source src="ats-video.mp4" type="video/mp4" />
+        متصفحك لا يدعم تشغيل الفيديو.
+      </video>
+    </section>
+
+    <section id="testimonials">
+      <h2>آراء العملاء</h2>
+      <div class="testimonial active">
+        <h4>محمد أحمد – القاهرة</h4>
+        <p>"خدمة ممتازة وساعدوني أعدل CV بشكل احترافي"</p>
+        <div class="stars">★★★★★</div>
+      </div>
+      <div class="testimonial">
+        <h4>منة الله محمود – الجيزة</h4>
+        <p>"سريع في التسليم وCV متوافق مع الـ ATS"</p>
+        <div class="stars">★★★★★</div>
+      </div>
+      <div class="testimonial">
+        <h4>أحمد علي – الإسكندرية</h4>
+        <p>"أنصح بيهم جدًا، وفروا عليا وقت ومجهود"</p>
+        <div class="stars">★★★★★</div>
+      </div>
+      <div class="testimonial">
+        <h4>سارة خالد – المنصورة</h4>
+        <p>"CV منظم ومليان Keywords خلاني أوصل للإنترفيو"</p>
+        <div class="stars">★★★★★</div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>أسعارنا</h2>
+      <div class="pricing-cards">
+        <div class="price-card">
+          <h3>CV ATS</h3>
+          <p>75 جنيه</p>
+        </div>
+        <div class="price-card">
+          <h3>CV عربي</h3>
+          <p>60 جنيه</p>
+        </div>
+        <div class="price-card">
+          <h3>بورتفوليو</h3>
+          <p>250 جنيه</p>
+        </div>
+        <div class="price-card">
+          <h3>كافر ليتر</h3>
+          <p>50 جنيه</p>
+        </div>
+      </div>
+    </section>
+
+    <footer id="contact">
+      <p>
+        📩 تواصل معنا:
+        <a href="mailto:cvmasters@gmail.com">cvmasters@gmail.com</a> | 📱
+        <a
+          href="https://wa.me/201067307681?text=السلام عليكم، مهتم بخدمات CV Masters"
+          target="_blank"
+          >واتساب</a
+        >
+      </p>
+      <p>© 2025 CV Masters</p>
+    </footer>
+
+    <script>
+      // Testimonials Slider
+      let current = 0;
+      const testimonials = document.querySelectorAll(".testimonial");
+      setInterval(() => {
+        testimonials[current].classList.remove("active");
+        current = (current + 1) % testimonials.length;
+        testimonials[current].classList.add("active");
+      }, 3000);
+
+      // Toggle menu
+      function toggleMenu() {
+        const nav = document.querySelector("nav");
+        nav.style.display = nav.style.display === "flex" ? "none" : "flex";
+      }
+    </script>
+  </body>
+</html>
